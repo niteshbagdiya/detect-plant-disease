@@ -1,0 +1,23 @@
+# Ignore Python virtual environments
+
+venv/
+flask-api/venv/
+
+# Ignore model and weight files
+
+*.h5
+
+# Ignore Python cache files
+
+*.pyc
+**pycache**/
+
+# Node modules
+
+node_modules/
+
+# Environment files
+
+.env
+Backend/.env
+Frontend/.env
